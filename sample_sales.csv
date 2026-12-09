@@ -1,0 +1,14 @@
+
+Order_ID,Date,Region,Product,Customer,Sales,Profit,Quantity
+101,2026-01-05,North,Laptop,Alice,50000,10000,2
+102,2026-01-12,South,Phone,Bob,20000,5000,3
+103,2026-02-08,East,Laptop,Charlie,60000,15000,2
+104,2026-02-15,West,Tablet,David,15000,2000,1
+105,2026-03-03,North,Phone,Eve,25000,6000,4
+106,2026-03-17,South,Laptop,Frank,70000,18000,3
+107,2026-04-02,East,Tablet,Grace,12000,1000,1
+108,2026-04-19,West,Phone,Henry,30000,7000,2
+109,2026-05-06,North,Laptop,Ivy,200000,50000,8
+110,2026-05-21,South,Tablet,Jack,18000,3000,2
+111,2026-06-10,East,Phone,Kate,28000,6500,3
+112,2026-06-22,West,Laptop,Leo,65000,16000,2
