@@ -161,7 +161,6 @@ This provides a basic statistical approach to identifying unusual values in nume
 
 **Developed using:** Python, Streamlit, Pandas, NumPy, Plotly and OpenAI API.
 
-**Repository:** YOUR_GITHUB_REPOSITORY_URL
 
 ---
 
